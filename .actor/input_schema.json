@@ -1,0 +1,55 @@
+{
+  "title": "Chrome Web Store Extension Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchKeywords": {
+      "title": "Search Keywords",
+      "type": "array",
+      "description": "Keywords to search on Chrome Web Store (e.g., crm, seo, ai, shopify, email finder).",
+      "editor": "stringList",
+      "default": ["crm", "seo"],
+      "prefill": ["crm", "seo"]
+    },
+    "extensionUrlsOrIds": {
+      "title": "Direct Extension URLs or IDs (Optional)",
+      "type": "array",
+      "description": "Optional list of direct Chrome Web Store URLs or 32-character extension IDs to extract.",
+      "editor": "stringList",
+      "default": []
+    },
+    "minUsers": {
+      "title": "Minimum Active Users",
+      "type": "integer",
+      "description": "Filter out extensions with fewer active users than this number (0 for no limit).",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    },
+    "minRating": {
+      "title": "Minimum Rating (0 to 5)",
+      "type": "number",
+      "description": "Filter out extensions with an average rating below this score (0 for no limit).",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 5
+    },
+    "featuredOnly": {
+      "title": "Featured Extensions Only",
+      "type": "boolean",
+      "description": "Return only extensions carrying the Chrome Web Store Featured badge.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "maxItems": {
+      "title": "Maximum Extensions to Extract",
+      "type": "integer",
+      "description": "Maximum number of extension records to output.",
+      "editor": "number",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 1000
+    }
+  }
+}

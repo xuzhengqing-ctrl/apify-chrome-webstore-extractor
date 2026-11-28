@@ -1,0 +1,27 @@
+{
+  "actorSpecification": 1,
+  "title": "Chrome Web Store Extensions",
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "name",
+          "extensionId",
+          "usersCount",
+          "rating",
+          "ratingCount",
+          "isFeatured",
+          "category",
+          "version",
+          "updatedDate",
+          "developerEmail",
+          "storeUrl"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}
